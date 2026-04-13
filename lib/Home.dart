@@ -120,7 +120,7 @@ class HomePage extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
                     const Text(
-                      "©Gearki All rights reserved.",
+                      "©Gearki All rights reserved. ",
                       style: TextStyle(fontSize: 10),
                     ),
                     const SizedBox(height: 0),
